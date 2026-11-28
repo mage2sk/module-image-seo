@@ -6,6 +6,8 @@ The module is for store owners who want consistent image alt text for search eng
 
 Product page: [kishansavaliya.com/magento-2-image-seo.html](https://kishansavaliya.com/magento-2-image-seo.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Alt and title templates with the tokens `{{name}}`, `{{sku}}`, `{{store}}` and `{{category}}`.
