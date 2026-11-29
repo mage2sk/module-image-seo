@@ -48,7 +48,6 @@ class ImageAttributesPlugin
         if ($property === null) {
             try {
                 $property = new \ReflectionProperty(ImageHelper::class, '_product');
-                $property->setAccessible(true);
             } catch (\Throwable $e) {
                 return null;
             }
