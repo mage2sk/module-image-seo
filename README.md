@@ -159,7 +159,7 @@ The module creates no database tables and does not modify product data. Configur
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-image-seo.html](https://kishansavaliya.com/magento-2-image-seo.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-image-seo/issues)
 
